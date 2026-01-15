@@ -1517,4 +1517,7 @@ static inline s32 ath12k_pdev_get_noise_floor(struct ath12k *ar)
 	return ar->rssi_info.noise_floor;
 }
 
+/* Module parameters */
+extern bool ath12k_split_phy_mode;
+
 #endif /* _CORE_H_ */
