@@ -1518,5 +1518,6 @@ static inline s32 ath12k_pdev_get_noise_floor(struct ath12k *ar)
 
 /* Module parameters */
 extern bool ath12k_split_phy_mode;
+extern bool ath12k_force_dualmac;
 
 #endif /* _CORE_H_ */
